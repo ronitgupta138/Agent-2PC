@@ -28,3 +28,4 @@ pub mod heartbeat;
 pub mod checksum;
 pub mod fencing;
 pub mod metrics;
+pub mod retry;
